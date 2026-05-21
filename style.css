@@ -5,17 +5,18 @@
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background: linear-gradient(90deg,rgba(12, 9, 10, 1) 0%, rgba(43, 43, 43, 1) 47%, rgba(12, 9, 10, 1) 100%);
+    font-family: Merriweather;
+    background: linear-gradient(90deg,rgba(12, 9, 10, 1) 0%, rgb(70, 70, 70) 47%, rgba(12, 9, 10, 1) 100%);
     color: #333;
     line-height: 1.6;
 }
 
 .title {
-  background-color: #c8c8c8;
-    color: #fa003f  ;
+  background-color: #E5E7EB;
+    color: #240093   ;
     text-align: center;
     padding: 30px;
+    font-family: 'Georgia', Tahoma, Verdana, sans-serif;
 }
 
 .title h1 {
@@ -24,15 +25,15 @@ body {
 
 hr {
     border: none;
-    height: 3px;
-    background-color: #fa003f;
+    height: 10px;
+    background-color: #240093 ;
 }
 
 .intro {
     width: 80%;
     margin: 30px auto;
     text-align: center;
-    font-size: 18px;
+    font-size: 20px;
     color: whitesmoke;
 }
 
@@ -47,7 +48,7 @@ hr {
 }
 
 .card {
-  background-color: #c8c8c8;
+  background-color: #E5E7EB;
     width: 350px;
     padding: 20px;
     border-radius: 12px;
@@ -60,20 +61,26 @@ hr {
 }
 
 .card h2 {
-    color: #fa003f;
+    color: #240093;
     margin-bottom: 15px;
 }
 
 .card ul {
-    padding-left: 20px;
+    padding-left: 13.5px;
+    font-size: 20px;
 }
 
 .card li {
-    margin-bottom: 10px;
+    margin-bottom: 3px;
+    font-size: 20px;
+}
+
+.card p2 {
+    font-size: 21px;
 }
 
 footer {
-  background-color: #c8c8c8;
+  background-color: #E5E7EB;
     color: #1e3a8a;
     text-align: center;
     padding: 20px;
